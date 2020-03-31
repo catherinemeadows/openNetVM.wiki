@@ -59,7 +59,7 @@ Host hostname
 * To disconnect from a remote host, select **File -> Close Remote Connection** or exit VSCode 
 
 ## Nimbus Cluster Work Environment 
-* In order to work remotely in the Nimbus Cluster, you must be connected to the [GW VPN](https://seascf.seas.gwu.edu/vpn-access)
+* In order to work remotely in the Nimbus Cluster, you must be connected to the Nimbus VPN
 * Navigate to your system's ```.ssh``` directory: 
 
     ```$ cd /Users/[Username]/.ssh```
