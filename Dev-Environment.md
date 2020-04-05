@@ -1,6 +1,6 @@
 (Wiki page in progress)
 
-[Visual Studio Code Remote Development](https://code.visualstudio.com/docs/remote/remote-overview) allows contributors to use a consistent environment, access a development environment from multiple machines, and use runtimes not available on one's local OS. Their remote development platform can be configured with the [Nimbus Cluster](#Nimbus-Cluster-Work-Environment) and [CloudLab](#CloudLab-Work-Environment) for development evnironments.
+[Visual Studio Code Remote Development](https://code.visualstudio.com/docs/remote/remote-overview) allows contributors to use a consistent environment, access a development environment from multiple machines, and use runtimes not available on one's local OS. Their remote development platform can be configured with the [Nimbus Cluster](#Nimbus-Cluster-Work-Environment) and [CloudLab](#CloudLab-Work-Environment) for development environments.
 
 ## Getting Started
 * Download [Visual Studio Code](https://code.visualstudio.com/download) 
@@ -12,6 +12,8 @@
 * Reload VSCode after installation is complete 
 * Setup and install [OpenSSH](#Setup-OpenSSH) on your local machine if one is not already present
 * Setup your work environment with [CloudLab](#CloudLab-Work-Environment) and/or the [Nimbus Cluster](#Nimbus-Cluster-Work-Environment)
+* Install [cpplint](#CPPLINT-Setup) for style checking your C and C++ code 
+* Setup [Live Share](#Live-Share) so you can join and host real-time collaboration sessions
 
 ## Setup OpenSSH
 * Install [OpenSSH](https://code.visualstudio.com/docs/remote/troubleshooting#_installing-a-supported-ssh-client) if not already present on your machine
