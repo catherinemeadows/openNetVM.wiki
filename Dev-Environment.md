@@ -12,7 +12,7 @@
 * Reload VSCode after installation is complete 
 * Setup and install [OpenSSH](#Setup-OpenSSH) on your local machine if one is not already present
 * Setup your work environment with [CloudLab](#CloudLab-Work-Environment) and/or the [Nimbus Cluster](#Nimbus-Cluster-Work-Environment)
-* Install [cpplint](#CPPLINT-Setup) for style checking your C and C++ code 
+* Install [cpplint](#cpplint-Setup) for style checking your C and C++ code 
 * Setup [Live Share](#Live-Share) so you can join and host real-time collaboration sessions
 
 ## Setup OpenSSH
@@ -81,6 +81,7 @@ Host nimbnodeX
 * After the connection is complete, you will be in an empty window and can then navigate to any folder or workspace using **File -> Open** or **File -> WorkSpace** 
 * To disconnect from a remote host, select **File -> Close Remote Connection** or exit VSCode 
 
+## cpplint Setup
 
 ## Live Share
 Visual Studio [Live Share](https://code.visualstudio.com/blogs/2017/11/15/live-share) allows developers to collaboratively edit in real-time through [collaboration sessions](#Collaboration-Sessions). 
