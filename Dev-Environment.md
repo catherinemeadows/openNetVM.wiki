@@ -9,7 +9,7 @@
     * Launch VSCode
         * Click on the 'Extensions' icon on the left sidebar (```Shift + Command + X```)
         * Search 'Remote Development' and install the 'Visual Studio Remote Development Extension Pack'
-* Reload VSCode after installation is complete 
+* Reload VS Code after installation is complete 
 * Setup and install [OpenSSH](#Setup-OpenSSH) on your local machine if one is not already present
 * Setup your work environment with [CloudLab](#CloudLab-Work-Environment) and/or the [Nimbus Cluster](#Nimbus-Cluster-Work-Environment)
 * Install [cpplint](#cpplint-Setup) for style checking your C and C++ code 
@@ -30,7 +30,6 @@
 * Ensure your ```config``` file has the correct permisisons using command: 
 
     ```$ chmod 600 ~/.ssh/config```
-
 
 
 ## CloudLab Work Environment
@@ -58,7 +57,7 @@ Host hostname
 * VSCode will automatically connect and set itself up
     * See [Troubleshooting tips](https://code.visualstudio.com/docs/remote/troubleshooting#_troubleshooting-hanging-or-failing-connections) for connection issues and [Fixing SSH file permissions](https://code.visualstudio.com/docs/remote/troubleshooting#_fixing-ssh-file-permission-errors) for permissions errors
 * After the connection is complete, you will be in an empty window and can then navigate to any folder or workspace using **File -> Open** or **File -> WorkSpace** 
-* To disconnect from a remote host, select **File -> Close Remote Connection** or exit VSCode 
+* To disconnect from a remote host, select **File -> Close Remote Connection** or exit VS Code 
 
 ## Nimbus Cluster Work Environment 
 * In order to work remotely in the Nimbus Cluster, you must be connected to the Nimbus VPN
@@ -74,15 +73,25 @@ Host nimbnodeX
     Username user_name
 ```
  where 'X' is the node assigned by a Nimbus Cluster system administrator 
-* Launch VSCode and click on the green icon on the lower lefthand corner to open a remote window
+* Launch VS Code and click on the green icon on the lower lefthand corner to open a remote window
 * Select 'Remote-SSH: Connect to Host' and enter ```user@nimbus.seas.gwu.edu``` when prompted
 * VSCode will automatically connect and set itself up
     * See [Troubleshooting tips](https://code.visualstudio.com/docs/remote/troubleshooting#_troubleshooting-hanging-or-failing-connections) for connection issues and [Fixing SSH file permissions](https://code.visualstudio.com/docs/remote/troubleshooting#_fixing-ssh-file-permission-errors) for permissions errors
 * After the connection is complete, you will be in an empty window and can then navigate to any folder or workspace using **File -> Open** or **File -> WorkSpace** 
-* To disconnect from a remote host, select **File -> Close Remote Connection** or exit VSCode 
+* To disconnect from a remote host, select **File -> Close Remote Connection** or exit VS Code 
 
 ## cpplint Setup
-
+* Install cpplint:
+     * From [source](https://github.com/cpplint/cpplint) or
+     * Mac & Linux: 
+     ```$ sudo pip install cpplint ```
+     * Windows:
+     ```$ pip install cpplint ```
+* Install the cpplint extension
+     * From [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=mine.cpplint&ssr=false#overview)
+     * Launch VSCode
+        * Click on the 'Extensions' icon on the left sidebar (Shift + Command + X)
+        * Search 'cpplint' and install 
 ## Live Share
 Visual Studio [Live Share](https://code.visualstudio.com/blogs/2017/11/15/live-share) allows developers to collaboratively edit in real-time through [collaboration sessions](#Collaboration-Sessions). 
 * Install the Live Share extension: 
