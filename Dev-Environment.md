@@ -54,9 +54,17 @@ Host hostname
   AddKeysToAgent yes
 ```
 * Select 'Remote-SSH: Connect to Host' and enter ```ssh -p portNum user@hostname``` when prompted
-* VSCode will automatically connect and set itself up
+* VS Code will automatically connect and set itself up
     * See [Troubleshooting tips](https://code.visualstudio.com/docs/remote/troubleshooting#_troubleshooting-hanging-or-failing-connections) for connection issues and [Fixing SSH file permissions](https://code.visualstudio.com/docs/remote/troubleshooting#_fixing-ssh-file-permission-errors) for permissions errors
 * After the connection is complete, you will be in an empty window and can then navigate to any folder or workspace using **File -> Open** or **File -> WorkSpace** 
+* To initialize and run openNetVM, select **File -> Open** and navigate to ```/local/onvm/openNetVM/scripts```
+     * Select **Terminal -> New Terminal** and run
+     ``` 
+     $ source setup_cloudlab.sh  
+     $ sudo ifconfig ethXXX down
+     $ ./setup_environment.sh
+     ```
+     where ethXXX is the NIC(s) you would like to bind to DPDK
 * To disconnect from a remote host, select **File -> Close Remote Connection** or exit VS Code 
 
 ## Nimbus Cluster Work Environment 
