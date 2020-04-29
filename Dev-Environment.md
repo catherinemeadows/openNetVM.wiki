@@ -1,5 +1,3 @@
-(Wiki page in progress)
-
 [Visual Studio Code Remote Development](https://code.visualstudio.com/docs/remote/remote-overview) allows contributors to use a consistent environment, access a development environment from multiple machines, and use runtimes not available on one's local OS. Their remote development platform can be configured with the [Nimbus Cluster](#Nimbus-Cluster-Work-Environment) and [CloudLab](#CloudLab-Work-Environment) for development environments.
 
 ## Getting Started
@@ -89,6 +87,7 @@ Host nimbnodeX
 * To disconnect from a remote host, select **File -> Close Remote Connection** or exit VS Code 
 
 ## cpplint Setup
+* [Linting](https://code.visualstudio.com/docs/python/linting) extensions run automatically when you save a file. Issues are shown as underlines in the code editor and in the *Problems* panel   
 * Install cpplint:
      * From [source](https://github.com/cpplint/cpplint) or
      * Mac & Linux: 
